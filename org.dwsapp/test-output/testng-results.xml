@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="5" total="6" passed="1" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Opening browser success]]>
+    </line>
+    <line>
+      <![CDATA[Maximize browser sucess]]>
+    </line>
+    <line>
+      <![CDATA[waiting statement success]]>
+    </line>
+    <line>
+      <![CDATA[Browser Setup Success]]>
+    </line>
+    <line>
+      <![CDATA[WelcomePage object created]]>
+    </line>
+    <line>
+      <![CDATA[Login link got validated]]>
+    </line>
+    <line>
+      <![CDATA[Clicked on login link success]]>
+    </line>
+    <line>
+      <![CDATA[PropertiesLibrary object created]]>
+    </line>
+    <line>
+      <![CDATA[LoginPage object created]]>
+    </line>
+    <line>
+      <![CDATA[Email text field got validated]]>
+    </line>
+    <line>
+      <![CDATA[Entering the data in email text field is success]]>
+    </line>
+    <line>
+      <![CDATA[Password text field got validated]]>
+    </line>
+    <line>
+      <![CDATA[Entering the data in password text field is success]]>
+    </line>
+    <line>
+      <![CDATA[Login button got validated]]>
+    </line>
+    <line>
+      <![CDATA[Clicked on login button success]]>
+    </line>
+    <line>
+      <![CDATA[Login Success]]>
+    </line>
+    <line>
+      <![CDATA[Waiting statement successful]]>
+    </line>
+    <line>
+      <![CDATA[WelcomePage object created]]>
+    </line>
+    <line>
+      <![CDATA[Search box text field got validated ]]>
+    </line>
+    <line>
+      <![CDATA[ExcelLibrary object created]]>
+    </line>
+    <line>
+      <![CDATA[Entering the data in search box text field success]]>
+    </line>
+    <line>
+      <![CDATA[Search box button got validated]]>
+    </line>
+    <line>
+      <![CDATA[Clicked on search button success]]>
+    </line>
+    <line>
+      <![CDATA[product text link got validated ]]>
+    </line>
+    <line>
+      <![CDATA[Clicked on product text link success]]>
+    </line>
+    <line>
+      <![CDATA[Add to cart button got validated ]]>
+    </line>
+    <line>
+      <![CDATA[Clicked on add to cart button success]]>
+    </line>
+    <line>
+      <![CDATA[PlaceOrderPage object created]]>
+    </line>
+    <line>
+      <![CDATA[Shopping cart link got validated ]]>
+    </line>
+    <line>
+      <![CDATA[Clicked on shopping cart link success]]>
+    </line>
+    <line>
+      <![CDATA[Shopping cart link got validated ]]>
+    </line>
+    <line>
+      <![CDATA[Clicked on terms & conditions check box success]]>
+    </line>
+    <line>
+      <![CDATA[checkout button got validated ]]>
+    </line>
+    <line>
+      <![CDATA[Clicked on checkout button success]]>
+    </line>
+    <line>
+      <![CDATA[checkout button got validated ]]>
+    </line>
+    <line>
+      <![CDATA[Clicked on continue Button Billing Address success]]>
+    </line>
+    <line>
+      <![CDATA[checkout button got validated ]]>
+    </line>
+    <line>
+      <![CDATA[Clicked on continue Button shipping Address success]]>
+    </line>
+    <line>
+      <![CDATA[checkout button got validated ]]>
+    </line>
+    <line>
+      <![CDATA[Clicked on continue Button shipping method success]]>
+    </line>
+    <line>
+      <![CDATA[checkout button got validated ]]>
+    </line>
+    <line>
+      <![CDATA[Clicked on continue Button payment method success]]>
+    </line>
+    <line>
+      <![CDATA[checkout button got validated ]]>
+    </line>
+    <line>
+      <![CDATA[Clicked on continue Button payment information success]]>
+    </line>
+    <line>
+      <![CDATA[checkout button got validated ]]>
+    </line>
+    <line>
+      <![CDATA[Clicked on confirm Button success]]>
+    </line>
+    <line>
+      <![CDATA[---------->BookTest-Health Book product verified]]>
+    </line>
+    <line>
+      <![CDATA[WelcomePage object created]]>
+    </line>
+    <line>
+      <![CDATA[Logout Success]]>
+    </line>
+    <line>
+      <![CDATA[Browser Terminate Success]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-11-25T16:26:59 IST" name="RegressionSuite" finished-at="2025-11-25T16:27:50 IST" duration-ms="50989">
+    <groups>
+      <group name="RT">
+        <method signature="ProductTest.verifyHealthBook()[pri:1, instance:org.dwsapp.producttest.ProductTest@2362f559]" name="verifyHealthBook" class="org.dwsapp.producttest.ProductTest"/>
+      </group> <!-- RT -->
+    </groups>
+    <test started-at="2025-11-25T16:26:59 IST" name="Test" finished-at="2025-11-25T16:27:50 IST" duration-ms="50989">
+      <class name="org.dwsapp.producttest.ProductTest">
+        <test-method is-config="true" signature="reportSetup()[pri:0, instance:org.dwsapp.producttest.ProductTest@2362f559]" started-at="2025-11-25T16:26:59 IST" name="reportSetup" finished-at="2025-11-25T16:26:59 IST" duration-ms="350" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- reportSetup -->
+        <test-method is-config="true" signature="browserSetup(java.lang.String,java.lang.String)[pri:0, instance:org.dwsapp.producttest.ProductTest@2362f559]" started-at="2025-11-25T16:26:59 IST" name="browserSetup" finished-at="2025-11-25T16:27:11 IST" duration-ms="11827" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[https://demowebshop.tricentis.com/]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Opening browser success]]>
+            </line>
+            <line>
+              <![CDATA[Maximize browser sucess]]>
+            </line>
+            <line>
+              <![CDATA[waiting statement success]]>
+            </line>
+            <line>
+              <![CDATA[Browser Setup Success]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- browserSetup -->
+        <test-method is-config="true" signature="login()[pri:0, instance:org.dwsapp.producttest.ProductTest@2362f559]" started-at="2025-11-25T16:27:11 IST" name="login" finished-at="2025-11-25T16:27:17 IST" duration-ms="5757" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[WelcomePage object created]]>
+            </line>
+            <line>
+              <![CDATA[Login link got validated]]>
+            </line>
+            <line>
+              <![CDATA[Clicked on login link success]]>
+            </line>
+            <line>
+              <![CDATA[PropertiesLibrary object created]]>
+            </line>
+            <line>
+              <![CDATA[LoginPage object created]]>
+            </line>
+            <line>
+              <![CDATA[Email text field got validated]]>
+            </line>
+            <line>
+              <![CDATA[Entering the data in email text field is success]]>
+            </line>
+            <line>
+              <![CDATA[Password text field got validated]]>
+            </line>
+            <line>
+              <![CDATA[Entering the data in password text field is success]]>
+            </line>
+            <line>
+              <![CDATA[Login button got validated]]>
+            </line>
+            <line>
+              <![CDATA[Clicked on login button success]]>
+            </line>
+            <line>
+              <![CDATA[Login Success]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="verifyHealthBook()[pri:1, instance:org.dwsapp.producttest.ProductTest@2362f559]" started-at="2025-11-25T16:27:17 IST" name="verifyHealthBook" finished-at="2025-11-25T16:27:47 IST" duration-ms="30256" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Waiting statement successful]]>
+            </line>
+            <line>
+              <![CDATA[WelcomePage object created]]>
+            </line>
+            <line>
+              <![CDATA[Search box text field got validated ]]>
+            </line>
+            <line>
+              <![CDATA[ExcelLibrary object created]]>
+            </line>
+            <line>
+              <![CDATA[Entering the data in search box text field success]]>
+            </line>
+            <line>
+              <![CDATA[Search box button got validated]]>
+            </line>
+            <line>
+              <![CDATA[Clicked on search button success]]>
+            </line>
+            <line>
+              <![CDATA[product text link got validated ]]>
+            </line>
+            <line>
+              <![CDATA[Clicked on product text link success]]>
+            </line>
+            <line>
+              <![CDATA[Add to cart button got validated ]]>
+            </line>
+            <line>
+              <![CDATA[Clicked on add to cart button success]]>
+            </line>
+            <line>
+              <![CDATA[PlaceOrderPage object created]]>
+            </line>
+            <line>
+              <![CDATA[Shopping cart link got validated ]]>
+            </line>
+            <line>
+              <![CDATA[Clicked on shopping cart link success]]>
+            </line>
+            <line>
+              <![CDATA[Shopping cart link got validated ]]>
+            </line>
+            <line>
+              <![CDATA[Clicked on terms & conditions check box success]]>
+            </line>
+            <line>
+              <![CDATA[checkout button got validated ]]>
+            </line>
+            <line>
+              <![CDATA[Clicked on checkout button success]]>
+            </line>
+            <line>
+              <![CDATA[checkout button got validated ]]>
+            </line>
+            <line>
+              <![CDATA[Clicked on continue Button Billing Address success]]>
+            </line>
+            <line>
+              <![CDATA[checkout button got validated ]]>
+            </line>
+            <line>
+              <![CDATA[Clicked on continue Button shipping Address success]]>
+            </line>
+            <line>
+              <![CDATA[checkout button got validated ]]>
+            </line>
+            <line>
+              <![CDATA[Clicked on continue Button shipping method success]]>
+            </line>
+            <line>
+              <![CDATA[checkout button got validated ]]>
+            </line>
+            <line>
+              <![CDATA[Clicked on continue Button payment method success]]>
+            </line>
+            <line>
+              <![CDATA[checkout button got validated ]]>
+            </line>
+            <line>
+              <![CDATA[Clicked on continue Button payment information success]]>
+            </line>
+            <line>
+              <![CDATA[checkout button got validated ]]>
+            </line>
+            <line>
+              <![CDATA[Clicked on confirm Button success]]>
+            </line>
+            <line>
+              <![CDATA[---------->BookTest-Health Book product verified]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- verifyHealthBook -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:org.dwsapp.producttest.ProductTest@2362f559]" started-at="2025-11-25T16:27:47 IST" name="logout" finished-at="2025-11-25T16:27:49 IST" duration-ms="2197" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[WelcomePage object created]]>
+            </line>
+            <line>
+              <![CDATA[Logout Success]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="browserTeminate()[pri:0, instance:org.dwsapp.producttest.ProductTest@2362f559]" started-at="2025-11-25T16:27:49 IST" name="browserTeminate" finished-at="2025-11-25T16:27:50 IST" duration-ms="226" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser Terminate Success]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- browserTeminate -->
+        <test-method is-config="true" signature="reportTerminate()[pri:0, instance:org.dwsapp.producttest.ProductTest@2362f559]" started-at="2025-11-25T16:27:50 IST" name="reportTerminate" finished-at="2025-11-25T16:27:50 IST" duration-ms="304" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- reportTerminate -->
+      </class> <!-- org.dwsapp.producttest.ProductTest -->
+    </test> <!-- Test -->
+  </suite> <!-- RegressionSuite -->
+</testng-results>
