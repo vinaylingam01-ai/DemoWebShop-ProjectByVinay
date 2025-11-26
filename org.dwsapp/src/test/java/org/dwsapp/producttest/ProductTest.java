@@ -149,10 +149,7 @@ public class ProductTest extends BaseConfig
 		Reporter.log("Clicked on checkout button success",true);
 		
 		
-		selectOption(excellibrary.readSingleData("Addressdata", 1, 1), placeorderpage.getCountryDropdown());
-		enterDataOnElement(placeorderpage.getCityTF(),excellibrary.readSingleData("Addressdata", 2, 1));
-		enterDataOnElement(placeorderpage.getAddressTF(), );
-		
+	
 		
 		
 		
